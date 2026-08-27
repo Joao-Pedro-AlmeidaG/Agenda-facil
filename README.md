@@ -142,49 +142,8 @@ A aplicação foi planejada utilizando a seguinte arquitetura:
 
                          JWT
                   Autenticação e autorização
-                  
-📂 Estrutura do projeto
+                 
 
-              agenda-facil/
-          │
-          ├── src/
-          │   │
-          │   ├── config/
-          │   │   └── database.js
-          │   │
-          │   ├── controllers/
-          │   │   ├── usuarioController.js
-          │   │   ├── authController.js
-          │   │   ├── servicoController.js
-          │   │   └── agendamentoController.js
-          │   │
-          │   ├── graphql/
-          │   │   ├── schema.js
-          │   │   ├── resolvers.js
-          │   │   └── graphqlServer.js
-          │   │
-          │   ├── middleware/
-          │   │   └── authMiddleware.js
-          │   │
-          │   ├── models/
-          │   │   ├── Usuario.js
-          │   │   ├── Servico.js
-          │   │   └── Agendamento.js
-          │   │
-          │   ├── routes/
-          │   │   ├── usuarioRoutes.js
-          │   │   ├── authRoutes.js
-          │   │   ├── servicoRoutes.js
-          │   │   └── agendamentoRoutes.js
-          │   │
-          │   └── server.js
-          │
-          ├── .env
-          ├── .env.example
-          ├── .gitignore
-          ├── package.json
-          ├── package-lock.json
-          └── README.md
 
 
     
